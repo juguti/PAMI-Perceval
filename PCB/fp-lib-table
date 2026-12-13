@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "PAMI_Custom")(type "KiCad")(uri "${KIPRJMOD}/libs/PAMI_Custom.pretty")(options "")(descr "Custom and PartReel footprints for PAMI"))
+  (lib (name "Switch_THT_Wurth")(type "KiCad")(uri "${KIPRJMOD}/KiCad_WS-PBTU (rev26b)/footprints/Switch_THT_Wurth.pretty")(options "")(descr "Wurth WS-PBTU switches"))
+)
