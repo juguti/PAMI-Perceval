@@ -5777,10 +5777,6 @@
 		(uuid "faf39ff1-7e8b-461e-b91e-be94335d268a")
 	)
 	(no_connect
-		(at 212.09 100.33)
-		(uuid "1dd77139-63ec-4e06-85ff-7f32078717e5")
-	)
-	(no_connect
 		(at 212.09 87.63)
 		(uuid "312fb4f1-a798-4e41-87b5-68ea28064bb6")
 	)
@@ -5791,10 +5787,6 @@
 	(no_connect
 		(at 138.43 41.91)
 		(uuid "37e413a1-8dfb-415a-a4bf-838c07b0fee7")
-	)
-	(no_connect
-		(at 48.26 80.01)
-		(uuid "4238e3e8-1339-494b-a57d-0a12dab299e2")
 	)
 	(no_connect
 		(at 48.26 57.15)
@@ -5817,10 +5809,6 @@
 		(uuid "985f5fce-520f-46e7-9d28-727b08dce2bf")
 	)
 	(no_connect
-		(at 48.26 100.33)
-		(uuid "9dd0e8c7-1cf3-4fe7-ba1a-3aaf4f2f5885")
-	)
-	(no_connect
 		(at 48.26 54.61)
 		(uuid "af1f413f-496d-4cf3-994a-fd459fb9b4c6")
 	)
@@ -5839,14 +5827,6 @@
 	(no_connect
 		(at 139.7 162.56)
 		(uuid "b852874c-eba7-4e0f-be31-c6f6eeab3898")
-	)
-	(no_connect
-		(at 212.09 97.79)
-		(uuid "b920b8ad-a242-4bdd-88b2-cb2dd6a5ff50")
-	)
-	(no_connect
-		(at 212.09 85.09)
-		(uuid "d01b52be-8889-4c03-8cf2-925cfc50b838")
 	)
 	(no_connect
 		(at 48.26 85.09)
@@ -5871,10 +5851,6 @@
 	(no_connect
 		(at 83.82 72.39)
 		(uuid "f13c3795-d4de-473f-b347-56f0b158ec6d")
-	)
-	(no_connect
-		(at 48.26 97.79)
-		(uuid "ffe887bf-9c8a-4b63-a2c3-cf32ef2ec3e4")
 	)
 	(wire
 		(pts
@@ -15859,6 +15835,126 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 35.56 80.01) (xy 48.26 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "207caf13-d9cc-4a0e-9211-c3707fc17a7e")
+	)
+	(label "SWO"
+		(at 35.56 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99b39952-569c-4fc7-a7c2-e7fed146d4db")
+	)
+	(wire
+		(pts
+			(xy 35.56 97.79) (xy 48.26 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0aef45-d708-4dda-93f7-a30cf0af997c")
+	)
+	(label "VCP_TX"
+		(at 35.56 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "74457520-9647-4e53-b833-1c1ad91597ce")
+	)
+	(wire
+		(pts
+			(xy 35.56 100.33) (xy 48.26 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e909ecdc-1e30-4b38-a4c0-d26f8c07fa88")
+	)
+	(label "VCP_RX"
+		(at 35.56 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed9b7bab-6d0e-4b62-9a6e-47be4160484e")
+	)
+	(wire
+		(pts
+			(xy 219.71 85.09) (xy 212.09 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de9ef9bd-c84a-4418-880d-f0994738c789")
+	)
+	(label "SWO"
+		(at 219.71 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "532be0a1-03fd-4e4f-8b7b-e2467c14bd97")
+	)
+	(wire
+		(pts
+			(xy 219.71 97.79) (xy 212.09 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81927cfa-2c18-4f4c-aebf-9be7d99b5b09")
+	)
+	(label "VCP_RX"
+		(at 219.71 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "12945110-1918-447f-ad6d-0a0bf4fa5d57")
+	)
+	(wire
+		(pts
+			(xy 219.71 100.33) (xy 212.09 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d6696b-3dd1-416a-bdaa-216a04964c99")
+	)
+	(label "VCP_TX"
+		(at 219.71 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b278bc84-1c40-453e-9f83-40bfd02603a6")
 	)
 	(sheet_instances
 		(path "/"
