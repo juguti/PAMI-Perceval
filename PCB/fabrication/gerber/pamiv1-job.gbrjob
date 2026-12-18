@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.8-10.0.8~ubuntu26.04.1"
+      "Version": "10.0.6"
     },
-    "CreationDate": "2026-12-17T13:59:41+01:00"
+    "CreationDate": "2026-12-18T10:31:51+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -34,47 +34,47 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "pamiv1-F_Cu.gtl",
+      "Path": "pamiv1-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pamiv1-B_Cu.gbl",
+      "Path": "pamiv1-B_Cu.gbr",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pamiv1-F_Paste.gtp",
+      "Path": "pamiv1-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pamiv1-B_Paste.gbp",
+      "Path": "pamiv1-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pamiv1-F_Silkscreen.gto",
+      "Path": "pamiv1-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pamiv1-B_Silkscreen.gbo",
+      "Path": "pamiv1-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "pamiv1-F_Mask.gts",
+      "Path": "pamiv1-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "pamiv1-B_Mask.gbs",
+      "Path": "pamiv1-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "pamiv1-Edge_Cuts.gm1",
+      "Path": "pamiv1-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }
